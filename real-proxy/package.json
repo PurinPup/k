@@ -1,0 +1,13 @@
+{
+  "name": "real-proxy",
+  "version": "1.0.0",
+  "description": "Simple forward HTTP/HTTPS proxy",
+  "main": "server.js",
+  "type": "module",
+  "dependencies": {
+    "http-proxy": "^1.18.1"
+  },
+  "scripts": {
+    "start": "node server.js"
+  }
+}
